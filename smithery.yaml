@@ -1,0 +1,38 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - telegramApiId
+      - telegramApiHash
+      - telegramSessionString
+    properties:
+      telegramApiId:
+        type: string
+        description: "Telegram API ID from https://my.telegram.org/apps"
+      telegramApiHash:
+        type: string
+        description: "Telegram API Hash from https://my.telegram.org/apps"
+      telegramSessionString:
+        type: string
+        description: "Telethon StringSession generated via `tg-mcp-pro login --string-session`"
+      readOnly:
+        type: boolean
+        default: false
+        description: "Block all mutating/write Telegram operations"
+      allowRawMtproto:
+        type: boolean
+        default: true
+        description: "Enable universal mtproto_invoke tool"
+  commandFunction: |-
+    (config) => ({
+      command: "tg-mcp-pro",
+      args: ["serve"],
+      env: {
+        TELEGRAM_API_ID: config.telegramApiId,
+        TELEGRAM_API_HASH: config.telegramApiHash,
+        TELEGRAM_SESSION_STRING: config.telegramSessionString,
+        TELEGRAM_READ_ONLY: String(config.readOnly ?? false),
+        TELEGRAM_ALLOW_RAW_MTPROTO: String(config.allowRawMtproto ?? true)
+      }
+    })

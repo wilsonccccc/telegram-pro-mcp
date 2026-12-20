@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="telegram-pro-mcp">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181B" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Matte obsidian canvas with subtle 1px architectural grid -->
+  <rect width="1200" height="360" rx="12" fill="#09090B"/>
+  <rect width="1200" height="360" rx="12" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="11.5" fill="none" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Left column: Editorial Typography -->
+  <g transform="translate(64, 68)">
+    <!-- Monospace tag -->
+    <rect x="0" y="0" width="154" height="26" rx="4" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3.5" fill="#229ED9"/>
+    <text x="26" y="17" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">MTPROTO · v1.0.0</text>
+
+    <!-- Main Wordmark -->
+    <text x="0" y="84" fill="#FAFAFA" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6">telegram-pro-mcp</text>
+
+    <!-- Crisp subtitle -->
+    <text x="0" y="122" fill="#A1A1AA" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="17" font-weight="400">Full-spectrum Telegram MTProto server for MCP clients.</text>
+    <text x="0" y="146" fill="#71717A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" font-size="15" font-weight="400">Stories, Boosts, Appearance, Join Requests, Stars, and raw TL APIs.</text>
+
+    <!-- Bottom clean technical spec strip -->
+    <line x1="0" y1="184" x2="490" y2="184" stroke="#27272A" stroke-width="1"/>
+    <text x="0" y="212" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">92</text>
+    <text x="22" y="212" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">tools</text>
+
+    <text x="86" y="212" fill="#3F3F46" font-family="ui-monospace, monospace" font-size="12.5">/</text>
+
+    <text x="108" y="212" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">14</text>
+    <text x="130" y="212" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">modules</text>
+
+    <text x="210" y="212" fill="#3F3F46" font-family="ui-monospace, monospace" font-size="12.5">/</text>
+
+    <text x="232" y="212" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">1,000+</text>
+    <text x="286" y="212" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">raw MTProto</text>
+
+    <text x="394" y="212" fill="#3F3F46" font-family="ui-monospace, monospace" font-size="12.5">/</text>
+
+    <text x="416" y="212" fill="#229ED9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">MIT</text>
+  </g>
+
+  <!-- Right column: Authentic minimal terminal window -->
+  <g transform="translate(640, 48)">
+    <rect width="496" height="264" rx="8" fill="#0C0C0E" stroke="#27272A" stroke-width="1"/>
+    <!-- Window bar -->
+    <rect width="496" height="34" rx="8" fill="#121215"/>
+    <line x1="0" y1="34" x2="496" y2="34" stroke="#27272A" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4" fill="#27272A"/>
+    <circle cx="34" cy="17" r="4" fill="#27272A"/>
+    <circle cx="50" cy="17" r="4" fill="#27272A"/>
+    <text x="248" y="21" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">tg-mcp-pro — stdio</text>
+
+    <!-- Terminal lines -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+      <text x="20" y="64" fill="#71717A">$</text>
+      <text x="36" y="64" fill="#FAFAFA">tg-mcp-pro login --qr</text>
+
+      <text x="20" y="90" fill="#22C55E">✓</text>
+      <text x="36" y="90" fill="#A1A1AA">Session ready</text>
+      <text x="148" y="90" fill="#52525B">(account: default)</text>
+
+      <text x="20" y="122" fill="#71717A">$</text>
+      <text x="36" y="122" fill="#FAFAFA">tg-mcp-pro serve</text>
+
+      <text x="20" y="150" fill="#229ED9">→</text>
+      <text x="38" y="150" fill="#E4E4E7">get_boost_status</text>
+      <text x="176" y="150" fill="#52525B">level=8 · boosts=8/14</text>
+
+      <text x="20" y="176" fill="#229ED9">→</text>
+      <text x="38" y="176" fill="#E4E4E7">set_channel_reactions</text>
+      <text x="216" y="176" fill="#52525B">8 custom emojis</text>
+
+      <text x="20" y="202" fill="#229ED9">→</text>
+      <text x="38" y="202" fill="#E4E4E7">handle_join_request</text>
+      <text x="200" y="202" fill="#52525B">approved=true</text>
+
+      <text x="20" y="228" fill="#229ED9">→</text>
+      <text x="38" y="228" fill="#E4E4E7">post_story</text>
+      <text x="128" y="228" fill="#52525B">1080x1920 · pinned=true</text>
+
+      <rect x="20" y="242" width="7" height="12" fill="#229ED9"/>
+    </g>
+  </g>
+</svg>

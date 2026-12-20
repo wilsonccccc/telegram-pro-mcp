@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="telegram-pro-mcp Technical Architecture">
+  <rect width="1200" height="260" rx="10" fill="#09090B"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="9.5" fill="none" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Section label -->
+  <text x="48" y="38" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.2">ARCHITECTURE</text>
+
+  <!-- Orthogonal hairline connectors -->
+  <g stroke="#3F3F46" stroke-width="1.5" fill="none">
+    <line x1="276" y1="142" x2="342" y2="142"/>
+    <line x1="570" y1="142" x2="636" y2="142"/>
+    <line x1="864" y1="142" x2="930" y2="142"/>
+  </g>
+  <polygon points="342,137 350,142 342,147" fill="#71717A"/>
+  <polygon points="636,137 644,142 636,147" fill="#71717A"/>
+  <polygon points="930,137 938,142 930,147" fill="#229ED9"/>
+
+  <!-- Protocol labels above arrows -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#71717A" text-anchor="middle">
+    <text x="313" y="130">JSON-RPC</text>
+    <text x="607" y="130">policy</text>
+    <text x="901" y="130" fill="#229ED9">MTProto</text>
+  </g>
+
+  <!-- Box 1: Clients -->
+  <g transform="translate(48, 72)">
+    <rect width="228" height="140" rx="6" fill="#111113" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="30" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">01</text>
+    <text x="20" y="58" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">MCP Clients</text>
+    <line x1="20" y1="74" x2="208" y2="74" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="98" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">Antigravity · Claude</text>
+    <text x="20" y="118" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">Cursor · Windsurf</text>
+  </g>
+
+  <!-- Box 2: Server -->
+  <g transform="translate(350, 72)">
+    <rect width="220" height="140" rx="6" fill="#111113" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="30" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">02</text>
+    <text x="20" y="58" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">MCP Server</text>
+    <line x1="20" y1="74" x2="200" y2="74" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="98" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">14 tool modules</text>
+    <text x="20" y="118" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">stdio · sse · http</text>
+  </g>
+
+  <!-- Box 3: Guardrails -->
+  <g transform="translate(644, 72)">
+    <rect width="220" height="140" rx="6" fill="#111113" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="30" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">03</text>
+    <text x="20" y="58" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">Guardrails &amp; Pool</text>
+    <line x1="20" y1="74" x2="200" y2="74" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="98" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">READ_ONLY · allowlist</text>
+    <text x="20" y="118" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">multi-account sessions</text>
+  </g>
+
+  <!-- Box 4: Telegram -->
+  <g transform="translate(938, 72)">
+    <rect width="214" height="140" rx="6" fill="#111113" stroke="#229ED9" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="20" y="30" fill="#229ED9" font-family="ui-monospace, monospace" font-size="11">04</text>
+    <text x="20" y="58" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="600">Telegram API</text>
+    <line x1="20" y1="74" x2="194" y2="74" stroke="#27272A" stroke-width="1"/>
+    <text x="20" y="98" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">Telethon Layer 233+</text>
+    <text x="20" y="118" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="12">1,000+ raw TL calls</text>
+  </g>
+</svg>

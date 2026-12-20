@@ -1,0 +1,15 @@
+services:
+  telegram-pro-mcp:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./sessions:/root/.telegram-pro-mcp/sessions
+      - ./downloads:/app/downloads
+    ports:
+      - "8765:8765"
+    environment:
+      - TELEGRAM_MCP_TRANSPORT=streamable-http
+      - TELEGRAM_MCP_HOST=0.0.0.0
+      - TELEGRAM_MCP_PORT=8765
+    restart: unless-stopped
