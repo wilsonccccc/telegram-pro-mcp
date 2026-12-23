@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="assets/banner.svg" alt="telegram-pro-mcp" width="100%" />
 </p>
 
@@ -44,7 +44,7 @@ Most Telegram MCP servers only expose basic messaging. `telegram-pro-mcp` gives 
 ### 1. Install
 
 ```bash
-git clone https://github.com/flavel6363-max/telegram-pro-mcp.git
+git clone https://github.com/yunuswalsh-dev/telegram-pro-mcp.git
 cd telegram-pro-mcp
 pip install -e .
 ```
@@ -175,3 +175,4 @@ pytest -v
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Released under the [MIT License](LICENSE).
+
