@@ -10,6 +10,8 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-18181B?style=flat-square&labelColor=09090B" alt="MIT License" /></a>
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yunuswalsh-dev-telegram-pro-mcp-7c086d49/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yunuswalsh-dev-telegram-pro-mcp-7c086d49)
+
 ---
 
 **`telegram-pro-mcp`** is a full-spectrum Telegram MTProto [Model Context Protocol](https://modelcontextprotocol.io) server built on Telethon.
