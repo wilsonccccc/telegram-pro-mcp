@@ -44,7 +44,7 @@ Most Telegram MCP servers only expose basic messaging. `telegram-pro-mcp` gives 
 ### 1. Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/telegram-pro-mcp.git
+git clone https://github.com/flavel6363-max/telegram-pro-mcp.git
 cd telegram-pro-mcp
 pip install -e .
 ```
